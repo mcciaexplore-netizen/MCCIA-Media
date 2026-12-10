@@ -1,5 +1,16 @@
 [
   {
+    "checkedAt": "2026-12-10T18:03:03.518830+00:00",
+    "state": "partial",
+    "newItems": 0,
+    "totalItems": 7,
+    "failedSources": [
+      "Marathi MCCIA news (en)",
+      "MCCIA (mr)",
+      "MCCIA leadership (mr)"
+    ]
+  },
+  {
     "checkedAt": "2026-12-09T16:35:07.504556+00:00",
     "state": "success",
     "newItems": 0,
