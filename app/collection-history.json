@@ -1,5 +1,12 @@
 [
   {
+    "checkedAt": "2026-12-14T19:05:50.637658+00:00",
+    "state": "success",
+    "newItems": 0,
+    "totalItems": 7,
+    "failedSources": []
+  },
+  {
     "checkedAt": "2026-12-13T17:33:31.076214+00:00",
     "state": "success",
     "newItems": 0,
