@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-10T18:03:07+00:00",
+  "generatedAt": "2026-12-22T10:07:34+00:00",
   "methodology": "Automated URL reachability and page-title agreement audit. This does not replace editorial review of article contents.",
   "summary": {
-    "totalRecords": 2930,
-    "sourceCheckedRecords": 2930,
-    "withPublicUrl": 488,
+    "totalRecords": 2932,
+    "sourceCheckedRecords": 2932,
+    "withPublicUrl": 490,
     "withoutPublicUrl": 2442,
-    "reachablePublicUrls": 397,
+    "reachablePublicUrls": 399,
     "headlineConfirmed": 140,
-    "manualReviewRequired": 2790,
+    "manualReviewRequired": 2792,
     "categories": {
-      "discovery-link": 3,
+      "discovery-link": 5,
       "headline-confirmed": 140,
       "homepage-only": 31,
       "no-public-url": 2442,
@@ -860,6 +860,14 @@
       "category": "no-public-url",
       "url": null,
       "httpStatus": null,
+      "pageTitle": null,
+      "titleMatchScore": null
+    },
+    {
+      "recordId": "PG0132",
+      "category": "unreachable",
+      "url": "https://puneinternationalcentre.org/wp-content/uploads/2025/11/Annual-report-2024-25-Final-Version-29th-0.pdf",
+      "httpStatus": 404,
       "pageTitle": null,
       "titleMatchScore": null
     },
@@ -3388,6 +3396,14 @@
       "category": "no-public-url",
       "url": null,
       "httpStatus": null,
+      "pageTitle": null,
+      "titleMatchScore": null
+    },
+    {
+      "recordId": "PG0505",
+      "category": "unreachable",
+      "url": "https://puneinternationalcentre.org/wp-content/uploads/2023/08/Annual-Report-2022-23_08_Aug-28-_-Ver-4-_-7.10-PM.pdf",
+      "httpStatus": 404,
       "pageTitle": null,
       "titleMatchScore": null
     },
@@ -19816,6 +19832,14 @@
       "titleMatchScore": 0.32
     },
     {
+      "recordId": "PG2625",
+      "category": "no-public-url",
+      "url": null,
+      "httpStatus": null,
+      "pageTitle": null,
+      "titleMatchScore": null
+    },
+    {
       "recordId": "PG2626",
       "category": "restricted",
       "url": "https://www.thecompanycheck.com/people-profile/prashant-dagdu-girbane/05271979",
@@ -22280,28 +22304,12 @@
       "titleMatchScore": 0.154
     },
     {
-      "recordId": "PG2625",
-      "category": "no-public-url",
-      "url": null,
-      "httpStatus": null,
-      "pageTitle": null,
-      "titleMatchScore": null
-    },
-    {
       "recordId": "GN-AAFC509162617C",
       "category": "restricted",
       "url": "https://www.loksatta.com/pune/mccia-msme-helpline-nationwide-expansion-pune-print-news-rak-94-6112667/",
       "httpStatus": 403,
       "pageTitle": null,
       "titleMatchScore": null
-    },
-    {
-      "recordId": "GN-A2FB2CEE280C74",
-      "category": "reachable-title-review",
-      "url": "https://www.linkedin.com/posts/mcciapune_mccia-annualgeneralmeeting-industryleadership-activity-7500055815651856384-M7sa",
-      "httpStatus": 200,
-      "pageTitle": "#mccia #annualgeneralmeeting #industryleadership #businessleadership #punebusiness | Mahratta Chamber of Commerce, Industries and Agriculture, Pune (MCCIA)",
-      "titleMatchScore": 0.366
     },
     {
       "recordId": "GN-FF8EE0D863D638",
@@ -22320,20 +22328,12 @@
       "titleMatchScore": 0.4
     },
     {
-      "recordId": "PG0505",
-      "category": "unreachable",
-      "url": "https://puneinternationalcentre.org/wp-content/uploads/2023/08/Annual-Report-2022-23_08_Aug-28-_-Ver-4-_-7.10-PM.pdf",
-      "httpStatus": 404,
-      "pageTitle": null,
-      "titleMatchScore": null
-    },
-    {
-      "recordId": "PG0132",
-      "category": "unreachable",
-      "url": "https://puneinternationalcentre.org/wp-content/uploads/2025/11/Annual-report-2024-25-Final-Version-29th-0.pdf",
-      "httpStatus": 404,
-      "pageTitle": null,
-      "titleMatchScore": null
+      "recordId": "GN-A2FB2CEE280C74",
+      "category": "reachable-title-review",
+      "url": "https://www.linkedin.com/posts/mcciapune_mccia-annualgeneralmeeting-industryleadership-activity-7500055815651856384-M7sa",
+      "httpStatus": 200,
+      "pageTitle": "#mccia #annualgeneralmeeting #industryleadership #businessleadership #punebusiness | Mahratta Chamber of Commerce, Industries and Agriculture, Pune (MCCIA)",
+      "titleMatchScore": 0.366
     },
     {
       "recordId": "GN-4BE2DA20327075",
@@ -22342,6 +22342,22 @@
       "httpStatus": 200,
       "pageTitle": "🌱 𝐎𝐫𝐠𝐚𝐧𝐢𝐜 𝐚𝐠𝐫𝐢𝐜𝐮𝐥𝐭𝐮𝐫𝐞 𝐢𝐬 𝐦𝐨𝐫𝐞 𝐭𝐡? | LinkedIn",
       "titleMatchScore": 0.13
+    },
+    {
+      "recordId": "GN-A410D86FE29202",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjZqc2dDbXRxTFBXeWZIeFJ0ZmdzSGgtbWxyVUEzS0F0S0Q2LVNsLUtKS0FsTVZvOFpQd2hiYXlSSEZnazhHbGlUZ0ZrMjFkUDBiSFEyNHB6LVg1N1BaSHEzQmNYTC14XzZPZUFuNkZVLXJscmJxcmZIRUZsMk9mOXJUYjl2SkRBeldZSlk2bUpGRGtXckRhelhuYjRFaHM?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.014
+    },
+    {
+      "recordId": "GN-DCF995BCE1A2DB",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWVRFRW8tSWVQaElzNDhPbHNOdVBSaDV0c2ZuRFhXTU5mX21vUGhsUzh1Y0tvNzRfeGNVRllvUjBFdXZKeTBWT2pnd3NYWWNWNkVIZjZCc0J6R1k1NzBZTmI4RWlIRm1ETHZJUE5uT1huTFlxdGVnYmJramt1UDNjRlVYRjVhYTdsOW1BN1VrWDR5YkhBclk2S0JzVDNIaW5KcElnQl92MENPUjNhYkJFU0NhTVVaMmp6ajdEWUl6T3h4dkpEdTJGakRZMEVMZHVhR2VId1ptcXp3NXk3ZXNmQUhPNFFOT1RXX3FFckd5S1phWVhaRTNOekxlRTkwUVRFM3fSAYcCQVVfeXFMUFRGS21QanVoSDBhaW5uTkl5M3ZGd3doSGxoSmdGSnJXcXFDamVkTWM4b2VEZVdndUkwT1V0Q1l0ZS1jVDUxN0kxNXZyTmNXTUJ1a3Rxbk1PUUhBeTlUaFFWN2lmTlMydTAxekYtWkp0Q0JGMlRyUUFMQ203NEJiRlV5cEhWOTZyN1NUNVJqN0EyenNmWEtmMFVfcms4ZXJGU0tUMmRiVUoyUkJqeENMSWJpVVQ0bzA2eFFZY1ItMm41OEpoTnZjckRlR0NGbk91V3dOeVhscXc0Qm9CQnloWXJWa3RQQ3JCeklXS19aOVl3cnJMLWVJWnotRHJPamVWMVFTTDRrOEk?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.108
     }
   ]
 }
