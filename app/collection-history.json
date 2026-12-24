@@ -1,5 +1,14 @@
 [
   {
+    "checkedAt": "2026-12-24T10:16:13.878155+00:00",
+    "state": "partial",
+    "newItems": 0,
+    "totalItems": 9,
+    "failedSources": [
+      "Marathi MCCIA news (mr)"
+    ]
+  },
+  {
     "checkedAt": "2026-12-23T09:54:32.997157+00:00",
     "state": "success",
     "newItems": 0,
