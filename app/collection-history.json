@@ -1,5 +1,15 @@
 [
   {
+    "checkedAt": "2026-12-28T11:22:18.088498+00:00",
+    "state": "partial",
+    "newItems": 0,
+    "totalItems": 10,
+    "failedSources": [
+      "Director General / Prashant Girbane (mr)",
+      "MCCIA leadership (en)"
+    ]
+  },
+  {
     "checkedAt": "2026-12-27T10:12:31.809354+00:00",
     "state": "success",
     "newItems": 0,

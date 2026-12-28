@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-27T10:12:31.808978+00:00",
-  "state": "success",
+  "checkedAt": "2026-12-28T11:22:18.088125+00:00",
+  "state": "partial",
   "newItems": 0,
-  "failedWatches": 0,
+  "failedWatches": 2,
   "totalWatches": 10
 }
