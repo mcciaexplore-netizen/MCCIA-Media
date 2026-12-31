@@ -1,5 +1,14 @@
 [
   {
+    "checkedAt": "2026-12-31T10:48:03.444119+00:00",
+    "state": "partial",
+    "newItems": 0,
+    "totalItems": 10,
+    "failedSources": [
+      "Director General / Prashant Girbane (en)"
+    ]
+  },
+  {
     "checkedAt": "2026-12-30T10:40:39.633729+00:00",
     "state": "success",
     "newItems": 0,
